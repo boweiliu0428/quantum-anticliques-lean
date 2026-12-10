@@ -1,6 +1,6 @@
 # Rank-two scalar compressions and correctable qubits
 
-Lean sources for Bowei Liu's paper *Rank-two scalar compressions and the dimension threshold for a correctable qubit*.
+Lean sources for Bowei Liu's paper *Rank-two scalar compressions and the dimension threshold for a correctable qubit* (2026). [arXiv:2612.14414](https://arxiv.org/abs/2612.14414)
 
 For any `m` Hermitian matrices on an `n`-dimensional complex space with `n ≥ m + 2`, the library constructs an existence proof for a common two-dimensional subspace on which each matrix has scalar compression. It also proves that every operator system of complex dimension below `n` has a quantum 2-anticlique, that the diagonal algebra attains the sharp bound, and that the lower quantum Turán number satisfies `T↓(n,1) = n`.
 

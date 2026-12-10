@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this formalization, please cite the paper below."
+title: "Rank-two scalar compressions and correctable qubits"
+type: software
+authors:
+  - family-names: Liu
+    given-names: Bowei
+repository-code: "https://github.com/boweiliu0428/quantum-anticliques-lean"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Liu
+      given-names: Bowei
+  title: "Rank-two scalar compressions and the dimension threshold for a correctable qubit"
+  journal: arXiv
+  year: 2026
+  doi: "10.48550/arXiv.2612.14414"
+  url: "https://arxiv.org/abs/2612.14414"
